@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Management System</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="py-10 px-4">
+  <div id="message" class="flex items-center gap-3 px-5 py-3 rounded-xl shadow-lg text-white text-sm font-medium">
+    <span id="message-msg">User created successfully! </span>
+  </div>
+  
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-bold text-cyan-400 tracking-wide">User Management</h1>
+    </div>
+
+        <div class="rounded-2xl p-6 mb-6" style="background:#1e293b; border: 1px solid #334155;">
+      <div class="mb-4">
+        <label class="block text-slate-300 text-sm mb-1">User Name</label>
+        <input id="inp-name" type="text" placeholder="Enter user name"
+          class="w-full rounded-lg px-4 py-2.5 text-white text-sm border transition-all"
+          style="background:#0f172a; border-color:#334155;"/>
+        <p id="err-name" class="text-red-400 text-xs mt-1 hidden"></p>
+      </div>
+
+      <div class="mb-4">
+        <label class="block text-slate-300 text-sm mb-1">User Age</label>
+        <input id="inp-age" type="number" placeholder="Enter user age"
+          class="w-full rounded-lg px-4 py-2.5 text-white text-sm border transition-all"
+          style="background:#0f172a; border-color:#334155;"/>
+        <p id="err-age" class="text-red-400 text-xs mt-1 hidden"></p>
+      </div>
+
+      <div class="mb-5">
+        <label class="block text-slate-300 text-sm mb-1">User Email</label>
+        <input id="inp-email" type="email" placeholder="Enter user email"
+          class="w-full rounded-lg px-4 py-2.5 text-white text-sm border transition-all"
+          style="background:#0f172a; border-color:#334155;"/>
+        <p id="err-email" class="text-red-400 text-xs mt-1 hidden"></p>
+      </div>
+
+      <button id="btn-submit" 
+        class="w-full bg-info py-3 rounded-xl font-semibold text-slate-900 text-sm transition-all hover:opacity-90 active:scale-[0.98]">Create User
+      </button>
+    </div>
+
+    <div class="rounded-2xl overflow-hidden" style="background:#1e293b; border: 1px solid #334155;">
+      <div class="overflow-x-auto w-full">
+        <table class="w-full text-sm">
+          <thead>
+            <tr style="background:#0f172a; border-bottom: 1px solid #334155;">
+              <th class="px-4 py-3 text-left text-slate-400 font-semibold tracking-wider text-xs">#</th>
+              <th class="px-4 py-3 text-left text-slate-400 font-semibold tracking-wider text-xs">USER NAME</th>
+              <th class="px-4 py-3 text-left text-slate-400 font-semibold tracking-wider text-xs">USER EMAIL</th>
+              <th class="px-4 py-3 text-left text-slate-400 font-semibold tracking-wider text-xs">USER AGE</th>
+              <th class="px-4 py-3 text-left text-slate-400 font-semibold tracking-wider text-xs">ACTIONS</th>
+            </tr>
+          </thead>
+          <tbody id="users-table"></tbody>
+        </table>
+
+        <div id="empty-state" class="py-14 text-center text-slate-500 text-sm">No users yet. Add your first user above.</div>
+      </div>
+    </div>
+  </div>
+<script src="./script.js"></script>
+<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

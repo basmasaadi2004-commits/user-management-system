@@ -1,0 +1,43 @@
+    body {
+      background-color: #0f172a;
+      font-family: 'Segoe UI', sans-serif;
+      min-height: 100vh;
+    }
+
+    #message {
+      position: fixed;
+      top: 1.5rem;
+      right: 1.5rem;
+      z-index: 100;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      opacity: 0;
+      transform: translateY(-10px);
+      pointer-events: none;
+      background: #0e7490;
+      border: 1px solid #22d3ee50;
+   }
+   #message.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #22d3ee;
+    }
+
+    input.error {
+      border-color: #ef4444 !important;
+      box-shadow: 0 0 0 2px #ef444460;
+    }
+
+    tbody tr {
+      transition: background 0.2s;
+    }
+    tbody tr:hover {
+      background-color: #1e3a4a !important;
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #22d3ee40; border-radius: 3px; }
